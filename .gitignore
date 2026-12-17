@@ -1,0 +1,16 @@
+# Downloaded audio
+music/
+*.mp3
+*.webm
+*.m4a
+*.opus
+*.webp
+*.png
+*.jpg
+*.part
+*.ytdl
+
+# Python
+__pycache__/
+*.pyc
+.venv/
